@@ -12,6 +12,11 @@
 - **[amax](https://github.com/ReachForStar/amax)** — AMAX Dashboard，展示账户当日 Token 消耗、费用与剩余额度
 - **[dnsopt-swift](https://github.com/ReachForStar/dnsopt-swift)** — DNS 批量测速与一键切换，支持 DoH、污染检测与时序监控
 
+## Fork 项目
+
+- **[zed-ZH_CN](https://github.com/ReachForStar/zed-ZH_CN)** — Zed 编辑器简体中文汉化版，完整中文界面
+- **[dsh-studio](https://github.com/ReachForStar/dsh-studio)** — DeepSeek Harness：Everything is a Plugin
+
 ## 私有项目
 
 - **摘星输入法** — 基于 Fcitx5 的 Linux 本地中文输入法，支持全拼、小鹤双拼、模糊音、个人学习与离线联想
