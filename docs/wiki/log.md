@@ -10,3 +10,8 @@
 - 核对账号仓库：公开原创 7 个、公开 fork 2 个、活跃私有 9 个。
 - README 补 pi-qqbot，新增「Fork 项目」节（zed-ZH_CN、dsh-studio），同步私有项目清单。
 - 提交 362095a、b483f39 并推送。
+
+## [2026-12-03] feat | Fork 项目并入公开项目
+
+- 按用户要求，将 zed-ZH_CN、dsh-studio 从「Fork 项目」节移入「公开项目」。
+- 提交 cff2e3f 并推送。
