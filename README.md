@@ -5,6 +5,7 @@
 ## 公开项目
 
 - **[pi-weixin-bridge](https://github.com/ReachForStar/pi-weixin-bridge)** — 微信 ClawBot ↔ pi 桥接服务，iLink 协议直连，pi SDK 同进程接入
+- **[pi-qqbot](https://github.com/ReachForStar/pi-qqbot)** — 把 pi agent 接入 QQ 私聊与群聊的桥接服务，含后台服务与身份库
 - **[excalidraw-tools-mcp](https://github.com/ReachForStar/excalidraw-tools-mcp)** — 面向 AI Agent 的 Excalidraw 画布工具，MCP server（stdio + Streamable HTTP）与 cordis plugin
 - **[dsh-client-ui-polish](https://github.com/ReachForStar/dsh-client-ui-polish)** — DeepSeek Harness 客户端增强插件集：界面美化、会话统计、Excalidraw 工具、pi 子代理与 AMAX 模型接入
 - **[reachforstar-llm-wiki](https://github.com/ReachForStar/reachforstar-llm-wiki)** — LLM Wiki 知识库模式与 wiki-memory hook，自动建库、注入导航、qmd 检索
@@ -16,6 +17,12 @@
 - **摘星输入法** — 基于 Fcitx5 的 Linux 本地中文输入法，支持全拼、小鹤双拼、模糊音、个人学习与离线联想
 - **monitorctl** — 跨平台显示器管理软件，通过 DDC/CI 控制亮度、对比度、音量与输入源
 - **MirrorFlow** — HarmonyOS 投屏、远程控制与文件互传工具
+- **skills** — 个人 Agent Skills 集合，pi / Claude Code / Codex 通用
+- **rust-files** — 个人网盘：断点续传上传、回收站、WebDAV 与 S3 存储
+- **search** — 面向 Agent 与 RAG 的网页搜索与抓取服务
+- **a2a-bridge** — A2A 协议桥接，连接 pi、Claude Code 与 opencode
+- **desktop-resource-monitor** — Rust egui 桌面硬件监控浮窗，支持系统托盘
+- **qemu-kvm-templates** — Linux 与 Windows 11 的 QEMU/KVM 导入模板与网络配置
 
 ## 技术栈
 
