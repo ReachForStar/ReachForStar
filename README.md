@@ -11,8 +11,10 @@
 - **[reachforstar-llm-wiki](https://github.com/ReachForStar/reachforstar-llm-wiki)** — LLM Wiki 知识库模式与 wiki-memory hook，自动建库、注入导航、qmd 检索
 - **[amax](https://github.com/ReachForStar/amax)** — AMAX Dashboard，展示账户当日 Token 消耗、费用与剩余额度
 - **[dnsopt-swift](https://github.com/ReachForStar/dnsopt-swift)** — DNS 批量测速与一键切换，支持 DoH、污染检测与时序监控
-- **[zed-ZH_CN](https://github.com/ReachForStar/zed-ZH_CN)** — Zed 编辑器简体中文汉化版，完整中文界面
-- **[dsh-studio](https://github.com/ReachForStar/dsh-studio)** — DeepSeek Harness：Everything is a Plugin
+- **[codearts](https://github.com/ReachForStar/codearts)** — 华为云码道（CodeArts）OAuth provider 插件，接入 magpie / OpenCode；fork 自 yuweihao17/codearts
+- **[tokendash](https://github.com/ReachForStar/tokendash)** — AI 编码用量本地仪表盘，解析 Claude Code / Codex / OpenClaw / OpenCode 会话；fork 自 zhangferry/tokendash
+- **[zed-ZH_CN](https://github.com/ReachForStar/zed-ZH_CN)** — Zed 编辑器简体中文汉化版，跟进上游并发布各平台安装包；fork 自 zed-industries/zed
+- **[dsh-studio](https://github.com/ReachForStar/dsh-studio)** — 文枢（Wenshu）论文工作台，基于 DeepSeek Harness 的自定义分支；fork 自 deepseek-ai/deepseek-harness
 
 ## 私有项目
 
