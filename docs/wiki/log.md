@@ -34,3 +34,8 @@
 - 同步三条与仓库 description 不一致的条目：dsh-studio 补「同一会话内完成论文阅读、实验与写作」；摘星输入法补「可选本地大模型增强」；a2a-bridge 补任务调用、多轮会话、skill 包与文件传输。
 - fork 差异更新：zed-ZH_CN 已合并上游 main 并发布 v1.33.0（领先 266、落后 1）；dsh-studio 已合并上游至 0.3.0-rc.4 并打 dsh-v0.3.0 标签（领先 662、落后 0，Release 为草稿）；codearts 领先 15、落后 0，PR #8 仍未合并；tokendash 已同步上游并提交 3 个修复（领先 3、落后 0）。
 - 待确认：actiondna 仓库已公开，README 仍写「This private repository」，且含 54 MB 论文实验数据，需决定改文案或转私有。
+
+## [2026-12-21] fix | 更正 dsh-studio 定位与 actiondna 可见性描述
+
+- 更正上一条：dsh-studio 仓库内无「文枢/Wenshu」代码、文档或提交，原「论文工作台」定位不成立；description 改为「DeepSeek Harness 定制分支：星域多智能体路由（启明/天权/瑶光/天梁）、A2A 网关与本地栈、Pi 后端与 Web UI 增强」，README 条目同步。
+- actiondna-symbolic-skeletal-alignment README 的「This private repository」改为「This repository」，与公开可见性一致（提交 07eb65a）。

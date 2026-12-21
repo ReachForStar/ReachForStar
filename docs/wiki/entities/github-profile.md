@@ -43,9 +43,8 @@ status: active
 ## 决策
 
 - 「私有项目」维持精选：README 列 9 个，未列出的 ChineseMedical-QA、docker_images_pusher、GPT-0-code-train、task 不补入（2026-12-13 用户决定）。
-- dsh-studio 仓库 description 已于 2026-12-13 改为文枢定位文案，不再沿用上游 tagline。
+- dsh-studio 仓库 description 于 2026-12-21 改为按实际定制内容描述（星域多智能体、A2A、Pi 后端、Web UI 增强）；此前「文枢论文工作台」定位在仓库内无对应代码与文档，已作废。
 
 ## 待确认
 
-- actiondna-symbolic-skeletal-alignment 已公开，但 README 的 Data availability 仍写「This private repository includes…」，与公开可见性矛盾；仓库含 54 MB 论文实验数据（骨骼关键点、专家评分），是否改为公开说明或转回私有需人工决定。
 - 「摘星输入法」条目对应仓库名为 `reachforstar-ime`，条目名与仓库名不一致。
