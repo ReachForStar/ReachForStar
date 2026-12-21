@@ -3,7 +3,7 @@ title: GitHub 个人主页仓库（ReachForStar/ReachForStar）
 type: entity
 tags: [github, profile, readme]
 created: 2026-12-03
-updated: 2026-12-13
+updated: 2026-12-21
 status: active
 ---
 
@@ -24,23 +24,28 @@ status: active
 - 描述以 GitHub 仓库 description 为准，保持中文一行。
 - 修改后提交并推送，主页内容自动更新。
 
-## 账号现状（2026-12-13 核对）
+## 账号现状（2026-12-21 核对）
 
-- 公开仓库 12 个：原创 8 个、fork 4 个（zed-ZH_CN、dsh-studio、codearts、tokendash），另有本 profile 仓库自身。
-- 私有仓库 13 个，README「私有项目」列出其中 9 个。
-- 资料：name 摘星、company 安徽中医药大学、location 中国安徽合肥、bio 与 README 签名一致；blog 与 twitter 为空。
+- 公开仓库 13 个（含本 profile 仓库）：原创 8 个、fork 4 个。原创为 pi-weixin-bridge、pi-qqbot、excalidraw-tools-mcp、dsh-client-ui-polish、reachforstar-llm-wiki、amax、dnsopt-swift、actiondna-symbolic-skeletal-alignment；fork 为 zed-ZH_CN、dsh-studio、codearts、tokendash。
+- 私有仓库 13 个，README「私有项目」维持精选 9 个。
+- README「公开项目」12 条，与 GitHub 公开仓库一一对应（不含 profile 自身）。
+- 资料：name 摘星、company 安徽中医药大学、location 中国，安徽，合肥、bio 与 README 签名一致；blog、twitter、hireable 为空；followers 3、following 6。
 
 ### fork 上游差异
 
 | fork | 上游 | 状态 |
 | --- | --- | --- |
-| zed-ZH_CN | zed-industries/zed | 分叉：领先 21、落后 256（停在 v1.32.0，上游已发 v1.33.0-pre） |
-| dsh-studio | deepseek-ai/deepseek-harness | 分叉：领先 765、落后 676（自有改动为文枢论文工作台） |
-| codearts | yuweihao17/codearts | 落后 15；自有 15 个提交已进入上游 PR #8（未合并） |
-| tokendash | zhangferry/tokendash | 无独有提交，fork main 是上游 main 祖先，落后 34 |
+| zed-ZH_CN | zed-industries/zed | 领先 266、落后 1；已合并上游 main（53 提交）并发布 v1.33.0（12-20） |
+| dsh-studio | deepseek-ai/deepseek-harness | 领先 662、落后 0；已合并上游至 0.3.0-rc.4，打 dsh-v0.3.0 标签（12-20），Release 仍为草稿 |
+| codearts | yuweihao17/codearts | 领先 15、落后 0；自有 15 个提交对应上游 PR #8，仍未合并 |
+| tokendash | zhangferry/tokendash | 领先 3、落后 0；已同步上游并提交 3 个修复（12-20） |
+
+## 决策
+
+- 「私有项目」维持精选：README 列 9 个，未列出的 ChineseMedical-QA、docker_images_pusher、GPT-0-code-train、task 不补入（2026-12-13 用户决定）。
+- dsh-studio 仓库 description 已于 2026-12-13 改为文枢定位文案，不再沿用上游 tagline。
 
 ## 待确认
 
-- 「私有项目」清单口径：当前列 9 个，实际私有 13 个；未列出的 4 个为 ChineseMedical-QA、docker_images_pusher、GPT-0-code-train、task。是否补入或维持精选需人工决定。
+- actiondna-symbolic-skeletal-alignment 已公开，但 README 的 Data availability 仍写「This private repository includes…」，与公开可见性矛盾；仓库含 54 MB 论文实验数据（骨骼关键点、专家评分），是否改为公开说明或转回私有需人工决定。
 - 「摘星输入法」条目对应仓库名为 `reachforstar-ime`，条目名与仓库名不一致。
-- dsh-studio 的 GitHub 仓库 description 仍为上游文案「DeepSeek Harness: Everything is a Plugin.」，与仓库实际的文枢定制 fork 定位不符，是否改 description 需人工决定。
