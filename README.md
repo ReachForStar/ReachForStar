@@ -15,7 +15,7 @@
 - **[codearts](https://github.com/ReachForStar/codearts)** — 华为云码道（CodeArts）OAuth provider 插件，接入 magpie / OpenCode；fork 自 yuweihao17/codearts
 - **[tokendash](https://github.com/ReachForStar/tokendash)** — AI 编码用量本地仪表盘，解析 Claude Code / Codex / OpenClaw / OpenCode 会话；fork 自 zhangferry/tokendash
 - **[zed-ZH_CN](https://github.com/ReachForStar/zed-ZH_CN)** — Zed 编辑器简体中文汉化版，跟进上游并发布各平台安装包；fork 自 zed-industries/zed
-- **[dsh-studio](https://github.com/ReachForStar/dsh-studio)** — 文枢（Wenshu）论文工作台，基于 DeepSeek Harness 的自定义分支，在同一会话内完成论文阅读、实验与写作；fork 自 deepseek-ai/deepseek-harness
+- **[dsh-studio](https://github.com/ReachForStar/dsh-studio)** — DeepSeek Harness 定制分支，含星域多智能体路由、A2A 网关与本地栈、Pi 后端及 Web UI 增强；fork 自 deepseek-ai/deepseek-harness
 
 ## 私有项目
 
